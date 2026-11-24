@@ -1,6 +1,6 @@
 
 function startInterview() {
-    alert("Welcome to AI Interview Simulator!");
+    window.location.href = "/login";
 }
 
 // AI Interviewer Voice
