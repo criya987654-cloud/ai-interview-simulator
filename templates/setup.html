@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Setup</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="setup-container">
+        <h1>Set Up Your Interview</h1>
+        <p>Choose your preferences to begin.</p>
+
+        <form id="interviewForm">
+
+            <label>Interview Type</label>
+            <select id="type">
+                <option value="Technical">Technical</option>
+                <option value="HR">HR</option>
+            </select>
+
+            <label>Domain</label>
+            <select id="domain">
+                <option value="Python">Python</option>
+                <option value="Java">Java</option>
+                <option value="C++">C++</option>
+                <option value="Data Structures">Data Structures</option>
+                <option value="Web Development">Web Development</option>
+            </select>
+
+            <label>Difficulty Level</label>
+            <select id="difficulty">
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+
+            <button type="submit">Start Interview</button>
+
+        </form>
+    </div>
+
+    <script>
+    document.getElementById("interviewForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const type = document.getElementById("type").value;
+        const domain = document.getElementById("domain").value;
+        const difficulty = document.getElementById("difficulty").value;
+
+        localStorage.setItem("interviewType", type);
+        localStorage.setItem("interviewDomain", domain);
+        localStorage.setItem("interviewDifficulty", difficulty);
+
+        window.location.href = "/interview";
+    });
+</script>
+
+</body>
+</html>

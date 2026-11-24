@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual AI Interviewer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>InterviewAI</h2>
+        <span>Live AI Interview Session</span>
+    </nav>
+
+    <div class="interview-room">
+
+        <h1>Welcome to Your Interview</h1>
+        <p class="subtitle">
+            Your AI interviewer is ready to meet you.
+        </p>
+
+       <div class="interviewer-card">
+
+    <div class="avatar-container">
+        <div class="hologram-ring">
+            <div class="avatar">
+    <img src="/static/ai-avatar.png" alt="AI Interviewer">
+</div>
+        </div>
+    </div>
+
+    <h2 id="interviewerName">AI Interviewer</h2>
+    <p>Virtual Technical Interviewer</p>
+
+    <div class="status">
+        <span class="dot"></span>
+        Ready for Interview
+    </div>
+
+</div>
+
+        
+
+        <div class="question-card">
+
+            <h3>Interview Question</h3>
+
+           <p id="progress" style="color:#93c5fd; margin-bottom:10px;"></p>
+<p id="question">Loading...</p>
+            
+
+            <button onclick="speakQuestion()">
+                🔊 Speak Question
+            </button>
+
+        </div>
+
+        <div class="answer-card">
+
+            <h3>Your Answer</h3>
+
+            <textarea
+                id="answer"
+                rows="5"
+                placeholder="Speak your answer or type here..."
+            ></textarea>
+
+            <div class="voice-controls">
+
+    <button id="micButton" onclick="toggleMic()">
+    🎤 Start Microphone
+</button>
+
+    <button onclick="stopSpeaking()">
+        🔊 Stop AI Voice
+    </button>
+
+</div>
+
+<p id="voiceStatus">
+    Microphone is ready.
+</p>
+
+            <button class="submit-button"
+                onclick="submitAnswer()">
+                Submit Answer
+            </button>
+
+<div id="feedback" style="display:none; text-align:left; margin-top:20px;"></div>
+
+<button id="nextButton" class="submit-button" style="display:none;"
+        onclick="nextQuestion()">Next Question →</button>
+            
+
+        </div>
+
+    </div>
+
+    <script src="/static/script.js?v=4"></script>
+
+</body>
+</html>
